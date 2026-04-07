@@ -1,0 +1,131 @@
+.promotions-section {
+  background: #f5f5f5;
+  padding-block: clamp(2.4rem, 5vw, 3.6rem);
+}
+
+.promotions-header {
+  text-align: center;
+  margin-bottom: 1.4rem;
+}
+
+.promotions-title {
+  margin: 0;
+  font-size: clamp(1.55rem, 3.3vw, 2.25rem);
+  font-weight: 800;
+  color: #79ad45;
+}
+
+.promotions-subtitle {
+  margin: 0.45rem auto 0;
+  max-width: 52ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #4b5563;
+}
+
+.promotions-rail {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+}
+
+.promotions-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.promotions-rail:active {
+  cursor: grabbing;
+}
+
+.promotions-track {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
+  padding: 0 1rem;
+}
+
+.promotion-card {
+  flex: 0 0 clamp(270px, 34vw, 360px);
+  scroll-snap-align: start;
+  border: 1px solid #e4e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(17, 24, 39, 0.07);
+  display: flex;
+  flex-direction: column;
+}
+
+.promotion-media {
+  position: relative;
+  min-height: 200px;
+  overflow: hidden;
+  background: #d8e8cf;
+}
+
+.promotion-image {
+  object-fit: cover;
+  object-position: center;
+}
+
+.promotion-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  font-size: 0.66rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: #f7941d;
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.promotion-body {
+  padding: 0.85rem 0.85rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.promotion-title {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.promotion-desc {
+  margin: 0.45rem 0 0.85rem;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: #6b7280;
+}
+
+.promotion-cta {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  text-decoration: none;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1;
+  padding: 0.48rem 0.82rem;
+  background: #79ad45;
+  border: 1px solid #79ad45;
+  color: #ffffff;
+}
+
+.promotion-cta:hover {
+  background: #6b9c3d;
+  border-color: #6b9c3d;
+}

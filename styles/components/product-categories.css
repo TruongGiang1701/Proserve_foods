@@ -1,0 +1,137 @@
+/* —— Our Products (category cards) —— */
+.product-categories-section {
+  background: #d8e8cf;
+  padding-block: clamp(2.4rem, 5vw, 3.5rem);
+}
+
+.product-categories-title {
+  margin: 0 0 clamp(1.35rem, 3vw, 2rem);
+  text-align: center;
+  font-size: clamp(1.45rem, 3vw, 2.1rem);
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.product-categories-rail {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  outline: none;
+  cursor: grab;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.product-categories-rail:active {
+  cursor: grabbing;
+}
+
+.product-categories-rail:focus-visible {
+  box-shadow: inset 0 0 0 2px rgba(247, 148, 29, 0.55);
+}
+
+.product-categories-rail::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.product-categories-track {
+  display: flex;
+  gap: 1.35rem;
+  width: max-content;
+  padding: 0 1rem 0.25rem 1rem;
+}
+
+.product-cat-card {
+  flex: 0 0 clamp(240px, 58vw, 320px);
+  scroll-snap-align: start;
+  scroll-snap-stop: normal;
+  text-decoration: none;
+  color: inherit;
+  -webkit-user-drag: none;
+}
+
+.product-cat-media {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.1);
+}
+
+.product-cat-image {
+  object-fit: cover;
+}
+
+.product-cat-placeholder {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, #9bb88a 0%, #6b8f5a 55%, #5a7a4a 100%);
+}
+
+.product-cat-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.12) 0%,
+    rgba(0, 0, 0, 0.28) 45%,
+    rgba(0, 0, 0, 0.45) 100%
+  );
+  z-index: 1;
+}
+
+.product-cat-badges {
+  position: absolute;
+  left: 10px;
+  bottom: 12px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.product-cat-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  line-height: 1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.product-cat-badge--truck {
+  background: #f7941d;
+  color: #ffffff;
+}
+
+.product-cat-badge--fork {
+  background: #79ad45;
+  color: #ffffff;
+}
+
+.product-cat-title {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0.75rem;
+  text-align: center;
+  font-size: clamp(1rem, 2.4vw, 1.35rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}

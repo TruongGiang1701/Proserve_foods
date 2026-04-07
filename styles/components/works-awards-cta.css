@@ -1,0 +1,208 @@
+/* —— How Do We Work(s) —— */
+.works-section {
+  background: #d8e8cf;
+  padding-block: clamp(2.4rem, 5vw, 3.4rem);
+}
+
+.works-title {
+  margin: 0 0 1.55rem;
+  text-align: center;
+  font-size: clamp(1.55rem, 3.6vw, 2.15rem);
+  font-weight: 800;
+  color: #2f2f2f;
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.9rem, 2.2vw, 1.6rem);
+}
+
+.works-card {
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 1.45rem 1.25rem;
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06);
+}
+
+.works-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.85rem;
+  color: #f7941d;
+}
+
+.works-card-title {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.works-card-desc {
+  margin: 0.55rem 0 0;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  color: #6b7280;
+}
+
+.works-card i {
+  font-size: 34px;
+  line-height: 1;
+}
+
+@media (max-width: 900px) {
+  .works-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* —— Rewards and Recognition —— */
+.awards-section {
+  background: #ffffff;
+  padding-block: clamp(2.4rem, 5vw, 3.2rem);
+}
+
+.awards-title {
+  margin: 0 0 1.35rem;
+  text-align: center;
+  font-size: clamp(1.45rem, 3vw, 2.05rem);
+  font-weight: 800;
+  color: #79ad45;
+}
+
+.awards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.8rem, 1.8vw, 1.35rem);
+  align-items: start;
+}
+
+.awards-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.awards-image {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+}
+
+.awards-caption-title {
+  margin: 0.45rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1f2937;
+}
+
+.awards-caption-subtitle {
+  margin: 0.2rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1f2937;
+}
+
+@media (max-width: 1024px) {
+  .awards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .awards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* —— Contact CTA —— */
+.cta-section {
+  position: relative;
+  height: clamp(330px, 40vw, 450px);
+  min-height: clamp(380px, 40vw, 500px);
+  overflow: hidden;
+}
+
+.cta-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.cta-bg-image {
+  object-fit: cover;
+  object-position: center;
+}
+
+.cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.cta-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.cta-copy {
+  max-width: 62ch;
+}
+
+@media (max-width: 640px) {
+  .cta-section {
+    height: 320px;
+    min-height: 320px;
+  }
+}
+
+.cta-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7ab245;
+  margin-bottom: 0.85rem;
+}
+
+.cta-title {
+  margin: 0;
+  font-size: clamp(1.35rem, 3.4vw, 2.35rem);
+  font-weight: 900;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  padding: 0.55rem 1.2rem;
+  border-radius: 3px;
+  background: #f7941d;
+  border: 2px solid #f7941d;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 0.85rem;
+}
+
+.cta-button:hover {
+  background: #ff9a2e;
+  border-color: #ff9a2e;
+}
